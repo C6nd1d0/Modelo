@@ -1,0 +1,180 @@
+header a{
+color: aliceblue;
+padding: 10px;
+text-decoration: none;
+border: 3px solid transparent ;
+}
+
+header div{
+display: flex;
+gap: 8px;
+
+
+}
+
+header a:hover{
+
+color: rgb(214, 214, 214);  
+border-bottom: 3px solid aliceblue;
+}
+
+header{
+background-color: rgb(0, 0, 0);
+color: aliceblue;
+height: 60px;
+margin: 0px;
+display: flex;
+align-items: center;
+justify-content: space-around;
+gap: 10px;
+}
+
+body{
+margin: 0%;
+background-color: rgba(35, 35, 35, 0.197);
+
+}
+.logo{
+    height: 50px;
+}
+
+.main{
+height: 500px;
+width: 100%;
+
+}
+
+footer{
+height: 95px;
+width: 100%;
+background-color: black;
+}
+
+footer a{
+text-decoration: none;
+color: rgba(255, 255, 255, 0.567);
+padding: 2px;
+
+}
+footer{
+padding: 10px;
+display: flex;
+flex-direction: column;
+margin-top: 15px;
+}
+
+.card img{
+
+height: 200px;
+margin-right: 5px;
+
+
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    min-height: 220px;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.cardholder{
+
+
+
+}
+
+
+
+.zap,
+.maps{
+    position: fixed;
+    display: inline-block;
+    width: fit-content;
+    height: fit-content;
+    border: none;
+    background: transparent;
+    z-index: 9999;
+}
+
+.zap{
+    bottom: 20px;
+    right: 20px;
+}
+
+.maps{
+    bottom: 90px;
+    right: 20px;
+}
+
+.zap img{
+    width: 55px;
+    height: 55px;
+}
+
+.maps img{
+    width: 50px;
+    height: 50px;
+}
+
+
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    header div{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main{
+        height: auto;
+        width: 100%;
+    }
+
+    .card{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .card img{
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 0 0 10px 0;
+    }
+
+    .zap{
+        right: 20px;
+        left: auto;
+    }
+
+    .maps{
+        right: 20px;
+        left: auto;
+    }
+}
+
+
+p{
+font-family: Arial, Helvetica, sans-serif;
+padding: 10px;
+
+
+}
+
+
+h2{
+padding: 10px;
+
+
+}
